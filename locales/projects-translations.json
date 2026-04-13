@@ -1,0 +1,278 @@
+{
+  "en": {
+    "skyline-business-center": {
+      "title": "Skyline Business Center",
+      "subtitle": "Structural glass façade and premium aluminum systems on a 22-story tower.",
+      "location": "Belgrade, New Belgrade",
+      "period": "2023-2025",
+      "value": "4.2M EUR",
+      "scope": "28,000 m² of façade surfaces",
+      "systems": "Structural façade, ALU portals, smoke vent systems",
+      "paragraphs": [
+        "The Skyline Business Center project encompassed complete design, manufacturing, and installation of a high-energy-efficiency façade envelope. The focus was on large glass panels, minimally visible profiles, and long-term system reliability.",
+        "In collaboration with the main designer, we developed a detailed package of junction nodes for connections between the glass façade and reinforced concrete structure, strictly adhering to tolerances on a building over 90 meters high.",
+        "A special challenge was the logistics of installation in the city center and work dynamics across zones. A phased delivery plan and night-time mode were introduced for key elements to keep the building functional during final construction stages.",
+        "The result is a representative business building with outstanding visual impact, reduced energy costs, and excellent user comfort in all seasons."
+      ],
+      "cta": "Do you have a similar large-scale project? / Our team prepares technical and financial solutions tailored to your building.",
+      "location_slug": "beograd"
+    },
+    "aurora-residence-complex": {
+      "title": "Aurora Residence Complex",
+      "subtitle": "Panoramic aluminum systems and sliding structures for premium apartments.",
+      "location": "New Belgrade",
+      "period": "2022-2025",
+      "value": "3.8M EUR",
+      "scope": "125 premium apartments",
+      "systems": "AL sliding systems, panoramic portals, smart glass",
+      "paragraphs": [
+        "The Aurora Residence Complex represents a bright residential building focused on panoramic views and unlimited access to exterior light. Every apartment is filled with glass surfaces that enable unrestricted visual connection with the Danube and surrounding nature.",
+        "The most advanced aluminum systems with the highest levels of thermal insulation were used, allowing residents to enjoy unlimited views without sacrificing energy efficiency.",
+        "We devoted special attention to details – from specialized fittings to sun protection systems that can be programmed and controlled via application.",
+        "The result is a modern residential complex that perfectly combines luxury, functionality, and technology."
+      ],
+      "cta": "Experience premium living with panoramic views.",
+      "location_slug": "vozdovac"
+    },
+    "emerald-office-park": {
+      "title": "Emerald Office Park",
+      "subtitle": "Ventilated façade with energy package for a modern business park.",
+      "location": "Novi Sad",
+      "period": "2023-2025",
+      "value": "5.1M EUR",
+      "scope": "3 lamellae, 42,000 m² of office space",
+      "systems": "Ventilated façade, HPL panels, smart systems",
+      "paragraphs": [
+        "Emerald Office Park is an ambitious project of three interconnected lamellae designed for the future business environment. The ventilated façade with HPL panels in various shades of green creates a dynamic visual expression.",
+        "Internally, systems for energy harvesting from rooftop solar panels, heat recovery from air, and intelligent climate control by zones are integrated.",
+        "We devoted special attention to water conservation through a rainwater collection system and gray water recycling.",
+        "The result is one of the most advanced business parks in the region, certified to LEED Platinum standards."
+      ],
+      "cta": "Build your future workspace with sustainable technology.",
+      "location_slug": "novi-sad"
+    },
+    "riverfront-hotel-spa": {
+      "title": "Riverfront Hotel & Spa",
+      "subtitle": "Glass railings, façade elements, and entrance systems for a prestigious hotel complex.",
+      "location": "Pančevo",
+      "period": "2022-2024",
+      "value": "4.5M EUR",
+      "scope": "185 rooms, spa center, restaurants",
+      "systems": "Glass railings, crawling systems, panoramic façades",
+      "paragraphs": [
+        "The Riverfront Hotel & Spa project capitalized on the picturesque riverside location to create a luxurious hospitality experience. The strategic placement of expansive glass elements provides guests with unobstructed views of the natural landscape.",
+        "The glass railings were engineered for maximum safety while maintaining visual transparency, creating a seamless connection between interior and exterior spaces.",
+        "The spa center features specialized glass partitioning systems designed to ensure privacy while maintaining the contemporary, open aesthetic throughout the facility.",
+        "The result is a prestigious hotel complex that seamlessly integrates with its natural surroundings, offering guests an unforgettable experience of comfort, elegance, and panoramic beauty."
+      ],
+      "cta": "Create luxury experiences with premium design.",
+      "location_slug": "pancevo"
+    },
+    "logistics-hub-zemun": {
+      "title": "Logistics Hub Zemun",
+      "subtitle": "Steel structures, façade panels, and sectional systems at an industrial center.",
+      "location": "Zemun",
+      "period": "2023-2024",
+      "value": "6.8M EUR",
+      "scope": "18,000 m² industrial hall",
+      "systems": "Steel structure, HPL panels, sectional doors",
+      "paragraphs": [
+        "The Logistics Hub Zemun represents a heavy-duty industrial facility designed for modern logistics operations with maximum efficiency. The steel structure with large spans allows for versatile warehouse configuration and future adaptability.",
+        "Twelve high-capacity sectional doors were integrated with horizontal opening mechanisms, enabling rapid loading and unloading operations while maintaining climate control.",
+        "The façade system combines HPL panels with efficient ventilation, ensuring optimal air circulation for temperature and humidity management in the industrial environment.",
+        "The result is a state-of-the-art logistics facility that meets the highest industrial standards, providing secure, efficient, and flexible space for demanding operations."
+      ],
+      "cta": "Optimize your industrial operations.",
+      "location_slug": "zemun"
+    },
+    "premium-mall-atrium": {
+      "title": "Premium Mall Atrium",
+      "subtitle": "Combination of PVC and AL systems for service and public zones.",
+      "location": "Kragujevac",
+      "period": "2022-2024",
+      "value": "7.2M EUR",
+      "scope": "280 business units",
+      "systems": "PVC systems, AL façades, smart windows",
+      "paragraphs": [
+        "The Premium Mall Atrium is a contemporary shopping center designed around the concept of a central atrium that maximizes natural light penetration throughout the facility.",
+        "The sophisticated combination of PVC and aluminum systems creates flexible, climate-controlled zones while maintaining visual continuity and open sightlines within the atrium space.",
+        "Special attention was paid to acoustic isolation between public areas and service zones, ensuring a pleasant shopping environment while minimizing operational noise.",
+        "The result is a modern shopping destination with 280 retail and service units, optimized for both customer experience and operational efficiency."
+      ],
+      "cta": "Create comprehensive shopping experiences.",
+      "location_slug": "kragujevac"
+    },
+    "panorama-medical-center": {
+      "title": "Panorama Medical Center",
+      "subtitle": "Glass partitions for clinical and administrative units.",
+      "location": "Niš",
+      "period": "2023-2025",
+      "value": "5.6M EUR",
+      "scope": "40 clinical units",
+      "systems": "Glass partitions, medical standards, acoustic panels",
+      "paragraphs": [
+        "The Panorama Medical Center is a specialist medical facility designed with glass partition systems that create distinct clinical and administrative zones while maintaining visual continuity and supporting infection control protocols.",
+        "All glass partitioning systems meet rigorous medical standards and were engineered to support sterile zone requirements, with specialized sealing and cleanroom compatibility.",
+        "Advanced acoustic panels achieve 52dB sound isolation between clinical units, ensuring patient privacy and enabling focused medical work without external interference.",
+        "The result is a modern medical facility that combines transparency, functionality, and safety, providing an optimal environment for patient care and medical expertise."
+      ],
+      "cta": "Design healthcare spaces for patient care.",
+      "location_slug": "nis"
+    },
+    "imperial-sky-villas": {
+      "title": "Imperial Sky Villas",
+      "subtitle": "Winter gardens, large glass surfaces, and custom aluminum details.",
+      "location": "Vračar, Belgrade",
+      "period": "2023-2025",
+      "value": "4.8M EUR",
+      "scope": "Penthouse and premium units",
+      "systems": "Winter gardens, AL sliding systems, glass roof panels",
+      "paragraphs": [
+        "The Imperial Sky Villas project represents the pinnacle of luxury residential design, featuring penthouses and premium units with expansive glass surfaces commanding panoramic city views.",
+        "Winter gardens with advanced thermal insulation create extended living spaces that provide year-round comfort, seamlessly bridging interior and exterior environments.",
+        "The custom aluminum sliding systems and glass roof panels were engineered to support innovative architectural details while maintaining structural integrity and energy performance.",
+        "The result is an exclusive residential collection offering uncompromising luxury, sophisticated design, and access to the most desirable city locations."
+      ],
+      "cta": "Live in luxury with sky-high views.",
+      "location_slug": "vracr"
+    }
+  },
+  "de": {
+    "skyline-business-center": {
+      "title": "Skyline Business Center",
+      "subtitle": "Strukturelle Glasfassade und Premium-Aluminiumsysteme auf einem 22-stöckigen Turm.",
+      "location": "Belgrad, Neu-Belgrad",
+      "period": "2023-2025",
+      "value": "4.2M EUR",
+      "scope": "28.000 m² Fassadenflächen",
+      "systems": "Strukturfassade, ALU-Portale, Rauchableitungssysteme",
+      "paragraphs": [
+        "Das Projekt Skyline Business Center umfasste die komplette Planung, Herstellung und Montage einer hochwertigen Fassadenhülle mit optimaler Energieeffizienz. Der Fokus lag auf großen Glaspanelen, minimal sichtbaren Profilen und langfristiger Zuverlässigkeit des Systems.",
+        "In Zusammenarbeit mit dem Projektanten entwickelten wir ein detailliertes Anschlussdetailpaket für die Verbindung zwischen Glaselement und Stahlbetonkonstruktion, mit strikter Einhaltung von Toleranzen an einem Gebäude über 90 Meter Höhe.",
+        "Eine besondere Herausforderung war die Montagelogistik in der Innenstadt und die phasierte Bauabwicklung nach Zonen. Ein gestaffelter Lieferplan und Nachtmodus für kritische Elemente wurden eingeführt, um die Gebäudefunktionalität während der Finalarbeiten zu sichern.",
+        "Das Ergebnis ist ein repräsentatives Geschäftsgebäude mit hervorragender optischer Wirkung, reduzierten Energiekosten und ausgezeichnetem Nutzerkomfort in allen Jahreszeiten."
+      ],
+      "cta": "Haben Sie ein ähnliches großformatiges Projekt? / Unser Team erstellt technische und finanzielle Lösungen nach Ihren spezifischen Anforderungen.",
+      "location_slug": "beograd"
+    },
+    "aurora-residence-complex": {
+      "title": "Aurora Residence Complex",
+      "subtitle": "Panorama-Aluminiumsysteme und Schiebefenster-Konstruktionen für Premium-Apartments.",
+      "location": "Neu-Belgrad",
+      "period": "2022-2025",
+      "value": "3.8M EUR",
+      "scope": "125 Premium-Apartments",
+      "systems": "AL-Schiebefenster, Panorama-Portale, Smart-Glas",
+      "paragraphs": [
+        "Das Aurora Residence Complex ist ein modernes Wohngebäude mit Fokus auf Panoramablicke und ungehindertem Zugang zum Außenlicht. Jedes Apartment ist mit großflächigen Glaselementen ausgestattet, die eine optisch uneingeschränkte Verbindung zur Donau und der umgebenden Natur ermöglichen.",
+        "Es wurden die fortschrittlichsten Aluminiumsysteme mit höchsten Wärmedämm-Niveaus eingesetzt, die es den Bewohnern ermöglichen, die unbegrenzten Ausblicke ohne Verlust der Energieeffizienz zu genießen.",
+        "Besondere Aufmerksamkeit galt den Details – von speziellen Beschlägen bis zu steuerbaren Sonnenschutzsystemen, die per Anwendung programmiert und kontrolliert werden können.",
+        "Das Ergebnis ist eine moderne Wohnanlage, die Luxus, Funktionalität und Technologie perfekt kombiniert."
+      ],
+      "cta": "Erleben Sie Premium-Wohnen mit Panoramablick.",
+      "location_slug": "vozdovac"
+    },
+    "emerald-office-park": {
+      "title": "Emerald Office Park",
+      "subtitle": "Hinterlüftete Fassade mit Energiepaket für modernen Büropark.",
+      "location": "Novi Sad",
+      "period": "2023-2025",
+      "value": "5.1M EUR",
+      "scope": "3 Lamellen, 42.000 m² Bürofläche",
+      "systems": "Hinterlüftete Fassade, HPL-Paneele, intelligente Systeme",
+      "paragraphs": [
+        "Der Emerald Office Park ist ein ehrgeiziges Projekt mit drei verbundenen Lamellen, entworfen für das Büroumfeld der Zukunft. Die hinterlüftete Fassade mit HPL-Paneelen in verschiedenen Grüntönen schafft einen dynamischen optischen Ausdruck.",
+        "Intern sind Systeme zur Energiegewinnung von Dachsolarpanelen, Wärmeverwertung aus der Luft und intelligente Klimakontrolle nach Zonen integriert.",
+        "Besondere Aufmerksamkeit widmeten wir der Wassereinsparung durch Regenwassersammelsysteme und Grauwasserrecycling.",
+        "Das Ergebnis ist einer der fortschrittlichsten Büroparks in der Region mit LEED Platinum-Zertifizierung."
+      ],
+      "cta": "Bauen Sie Ihren zukünftigen Arbeitsbereich mit nachhaltiger Technologie.",
+      "location_slug": "novi-sad"
+    },
+    "riverfront-hotel-spa": {
+      "title": "Riverfront Hotel & Spa",
+      "subtitle": "Glasgeländer, Fassadenelemente und Eingangssysteme für repräsentatives Hotelkomplex.",
+      "location": "Pančevo",
+      "period": "2022-2024",
+      "value": "4.5M EUR",
+      "scope": "185 Zimmer, Spa-Zentrum, Restaurants",
+      "systems": "Glasgeländer, Schiebetürsysteme, Panorama-Fassaden",
+      "paragraphs": [
+        "Das Projekt Riverfront Hotel & Spa nutzte die malerische Flusslage, um ein luxuriöses Hospitality-Erlebnis zu schaffen. Die strategische Platzierung großflächiger Glaselemente ermöglicht Gästen ungehinderte Aussichten auf die natürliche Landschaft.",
+        "Die Glasgeländer wurden für maximale Sicherheit ausgelegt und erhalten gleichzeitig optische Transparenz, wodurch eine nahtlose Verbindung zwischen Innen- und Außenbereichen entsteht.",
+        "Das Spa-Zentrum verfügt über spezialisierte Glasspartitionierungssysteme, die Privatsphäre sichern und gleichzeitig die zeitgenössische, offene Ästhetik behalten.",
+        "Das Ergebnis ist ein repräsentatives Hotelkomplex, das sich nahtlos in seine natürliche Umgebung integriert und Gästen ein unvergessliches Erlebnis aus Komfort, Eleganz und Panoramablick bietet."
+      ],
+      "cta": "Schaffen Sie Luxuserlebnisse mit Premium-Design.",
+      "location_slug": "pancevo"
+    },
+    "logistics-hub-zemun": {
+      "title": "Logistics Hub Zemun",
+      "subtitle": "Stahlkonstruktionen, Fassadenpaneele und Sektionaltore im Industriezentrum.",
+      "location": "Zemun",
+      "period": "2023-2024",
+      "value": "6.8M EUR",
+      "scope": "18.000 m² Industriehalle",
+      "systems": "Stahlkonstruktion, HPL-Paneele, Sektionaltore",
+      "paragraphs": [
+        "Der Logistics Hub Zemun ist eine leistungsstarke Industrieanlage für moderne Logistikoperationen mit maximaler Effizienz. Die Stahlkonstruktion mit großen Spannweiten ermöglicht flexible Lagerkonfiguration und zukünftige Anpassbarkeit.",
+        "Zwölf Hochleistungs-Sektionaltore wurden mit horizontalen Öffnungsmechanismen integriert, die schnelle Be- und Entladungen bei Klimaregelung ermöglichen.",
+        "Das Fassadensystem kombiniert HPL-Paneele mit effizienter Belüftung und stellt optimale Luftzirkulation für Temperatur- und Feuchtigkeitskontrolle sicher.",
+        "Das Ergebnis ist eine moderne Logistikanlage, die höchste Industriestandards erfüllt und sicheren, effizienten und flexiblen Platz für anspruchsvolle Operationen bietet."
+      ],
+      "cta": "Optimieren Sie Ihre Industriebetriebe.",
+      "location_slug": "zemun"
+    },
+    "premium-mall-atrium": {
+      "title": "Premium Mall Atrium",
+      "subtitle": "Kombination von PVC- und AL-Systemen für Service- und öffentliche Bereiche.",
+      "location": "Kragujevac",
+      "period": "2022-2024",
+      "value": "7.2M EUR",
+      "scope": "280 Geschäftseinheiten",
+      "systems": "PVC-Systeme, AL-Fassaden, intelligente Fenster",
+      "paragraphs": [
+        "Das Premium Mall Atrium ist ein modernes Einkaufszentrum, das um ein Zentralatrium konzipiert ist, das die Tageslichtdurchdringung in der gesamten Anlage maximiert.",
+        "Die durchdachte Kombination von PVC- und Aluminiumsystemen schafft flexible, klimatisierte Zonen bei Wahrung optischer Kontinuität und offener Sichtlinien im Atrium-Raum.",
+        "Besondere Aufmerksamkeit galt der Schallabsorption zwischen öffentlichen und Servicebereich, was ein angenehmes Einkaufserlebnis bei minimalem Betriebslärm sichert.",
+        "Das Ergebnis ist ein modernes Shopping-Ziel mit 280 Einzelhandels- und Serviceeinheiten, optimiert für Kundenerlebnis und Betriebseffizienz."
+      ],
+      "cta": "Schaffen Sie umfassende Einkaufserlebnisse.",
+      "location_slug": "kragujevac"
+    },
+    "panorama-medical-center": {
+      "title": "Panorama Medical Center",
+      "subtitle": "Glastrennsysteme für klinische und administrative Einheiten.",
+      "location": "Niš",
+      "period": "2023-2025",
+      "value": "5.6M EUR",
+      "scope": "40 klinische Einheiten",
+      "systems": "Glastrenung, medizinische Standards, akustische Paneele",
+      "paragraphs": [
+        "Das Panorama Medical Center ist eine Fachklinik mit Glastrennsystemen, die verschiedene klinische und administrative Zonen schaffen und gleichzeitig optische Kontinuität sowie Einhaltung von Hygiene-Anforderungen unterstützen.",
+        "Alle Glastrennsysteme erfüllen strenge medizinische Standards und wurden für Reinraumanforderungen entwickelt, mit spezialisierter Abdichtung und Reinraumkompatibilität.",
+        "Fortschrittliche akustische Paneele erreichen 52dB Schallausreißung zwischen klinischen Einheiten und sichern Patientenprivatsphäre sowie konzentriertes medizinisches Arbeiten.",
+        "Das Ergebnis ist eine moderne Klinik, die Transparenz, Funktionalität und Sicherheit verbindet und eine optimale Umgebung für Patientenversorgung und medizinische Leistung bietet."
+      ],
+      "cta": "Gestalten Sie Gesundheitsräume für optimale Patientenversorgung.",
+      "location_slug": "nis"
+    },
+    "imperial-sky-villas": {
+      "title": "Imperial Sky Villas",
+      "subtitle": "Wintergärten, großflächige Glaser und individuelle Aluminiumdetails.",
+      "location": "Vračar, Belgrad",
+      "period": "2023-2025",
+      "value": "4.8M EUR",
+      "scope": "Penthouse- und Premium-Einheiten",
+      "systems": "Wintergärten, AL-Schiebefenster, Glasdach-Paneele",
+      "paragraphs": [
+        "Das Imperial Sky Villas Projekt repräsentiert den Gipfel des Luxus-Wohndesigns mit Penthouse- und Premium-Einheiten mit großflächigen Glaselementen und panoramischen Stadtblicken.",
+        "Wintergärten mit fortgeschrittener Wärmeisolierung schaffen erweiterte Wohnräume mit ganzjährigem Komfort und nahtlose Übergänge zwischen Innen- und Aussenbereich.",
+        "Die individuellen Aluminiumschiebefenster und Glasdach-Paneele wurden entwickelt, um innovative architektonische Details zu unterstützen unter Bewahrung struktureller Integrität und Energieleistung.",
+        "Das Ergebnis ist eine exklusive Wohnkollektion, die kompromisslosen Luxus, anspruchsvolltes Design und Zugang zu den begehrtesten Stadtlagen bietet."
+      ],
+      "cta": "Wohnen Sie in Luxus mit Himmelshöhen-Ausblicken.",
+      "location_slug": "vracr"
+    }
+  }
+}

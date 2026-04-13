@@ -1,0 +1,38 @@
+<header>
+  <div class="header-inner">
+    <a href="../index.html" class="logo">
+      <div class="logo-icon" aria-hidden="true">PM</div>
+      <div class="logo-text">PIMAS</div>
+    </a>
+    <div class="hamburger" onclick="toggleNav()" aria-label="Meni" role="button" tabindex="0" onkeydown="if(event.key==='Enter') toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+    <nav id="mainNav">
+      <a href="../index.html#o-nama" data-i18n="nav.about">O Nama</a>
+      <div class="nav-dropdown">
+        <a href="../index.html#proizvodi" class="nav-dropdown-toggle active" data-i18n="nav.products">Proizvodi <svg class="dropdown-arrow" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></a>
+        <ul class="dropdown-menu">
+          <li><a href="../proizvodi/aluminijumska-stolarija.html" style="color: var(--accent)" data-i18n="dropdown.alu">Aluminijumska stolarija</a></li>
+          <li><a href="../proizvodi/staklene-fasade.html" data-i18n="dropdown.fas">Staklene fasade</a></li>
+          <li><a href="../proizvodi/ventilisane-fasade.html" data-i18n="dropdown.vent">Ventilisane fasade</a></li>
+          <li><a href="../proizvodi/celicne-konstrukcije.html" data-i18n="dropdown.cel">Čelične konstrukcije</a></li>
+          <li><a href="../proizvodi/staklene-baste.html" data-i18n="dropdown.baste">Staklene bašte</a></li>
+          <li><a href="../proizvodi/pvc-stolarija.html" data-i18n="dropdown.pvc">PVC stolarija</a></li>
+          <li><a href="../proizvodi/staklene-ograde.html" data-i18n="dropdown.ogr">Staklene ograde</a></li>
+          <li><a href="../proizvodi/enterijerske-pregrade.html" data-i18n="dropdown.preg">Enterijerske pregrade</a></li>
+          <li><a href="../proizvodi/rolo-segmentna-vrata.html" data-i18n="dropdown.rolo">Rolo i segmentna vrata</a></li>
+          <li><a href="../proizvodi/ostalo.html" data-i18n="dropdown.ostalo">Ostalo</a></li>
+        </ul>
+      </div>
+      <a href="../index.html#reference" data-i18n="nav.references">Reference</a>
+      <a href="../index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
+      <div class="lang-switcher">
+        <a href="#" class="lang-btn active" data-lang="sr">SR</a>
+        <span class="lang-sep">|</span>
+        <a href="#" class="lang-btn" data-lang="de">DE</a>
+        <span class="lang-sep">|</span>
+        <a href="#" class="lang-btn" data-lang="en">EN</a>
+      </div>
+    </nav>
+  </div>
+</header>
